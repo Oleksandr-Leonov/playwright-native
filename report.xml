@@ -1,18 +1,18 @@
-<testsuites id="" name="" tests="6" failures="2" skipped="0" errors="0" time="7.719517">
-<testsuite name="example.spec.js" timestamp="2026-12-14T18:07:51.823Z" hostname="chromium" tests="2" failures="0" skipped="0" time="0.955" errors="0">
-<testcase name="has title" classname="example.spec.js" time="0.541">
+<testsuites id="" name="" tests="6" failures="2" skipped="0" errors="0" time="9.798839">
+<testsuite name="example.spec.js" timestamp="2026-12-15T22:20:14.806Z" hostname="chromium" tests="2" failures="0" skipped="0" time="0.88" errors="0">
+<testcase name="has title" classname="example.spec.js" time="0.388">
 </testcase>
-<testcase name="get started link" classname="example.spec.js" time="0.414">
-</testcase>
-</testsuite>
-<testsuite name="example.spec.js" timestamp="2026-12-14T18:07:51.823Z" hostname="firefox" tests="2" failures="0" skipped="0" time="1.738" errors="0">
-<testcase name="has title" classname="example.spec.js" time="1.147">
-</testcase>
-<testcase name="get started link" classname="example.spec.js" time="0.591">
+<testcase name="get started link" classname="example.spec.js" time="0.492">
 </testcase>
 </testsuite>
-<testsuite name="example.spec.js" timestamp="2026-12-14T18:07:51.823Z" hostname="webkit" tests="2" failures="2" skipped="0" time="0.012" errors="0">
-<testcase name="has title" classname="example.spec.js" time="0.006">
+<testsuite name="example.spec.js" timestamp="2026-12-15T22:20:14.806Z" hostname="firefox" tests="2" failures="0" skipped="0" time="2.305" errors="0">
+<testcase name="has title" classname="example.spec.js" time="1.048">
+</testcase>
+<testcase name="get started link" classname="example.spec.js" time="1.257">
+</testcase>
+</testsuite>
+<testsuite name="example.spec.js" timestamp="2026-12-15T22:20:14.806Z" hostname="webkit" tests="2" failures="2" skipped="0" time="0.018" errors="0">
+<testcase name="has title" classname="example.spec.js" time="0.009">
 <failure message="example.spec.js:4:1 has title" type="FAILURE">
 <![CDATA[  [webkit] › example.spec.js:4:1 › has title ───────────────────────────────────────────────────────
 
@@ -125,7 +125,7 @@
 ]]>
 </system-out>
 </testcase>
-<testcase name="get started link" classname="example.spec.js" time="0.006">
+<testcase name="get started link" classname="example.spec.js" time="0.009">
 <failure message="example.spec.js:11:1 get started link" type="FAILURE">
 <![CDATA[  [webkit] › example.spec.js:11:1 › get started link ───────────────────────────────────────────────
 
