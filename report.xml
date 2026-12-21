@@ -1,18 +1,18 @@
-<testsuites id="" name="" tests="6" failures="2" skipped="0" errors="0" time="9.242662000000001">
-<testsuite name="example.spec.js" timestamp="2026-12-18T08:58:31.247Z" hostname="chromium" tests="2" failures="0" skipped="0" time="0.767" errors="0">
-<testcase name="has title" classname="example.spec.js" time="0.341">
+<testsuites id="" name="" tests="6" failures="2" skipped="0" errors="0" time="9.043427">
+<testsuite name="example.spec.js" timestamp="2026-12-21T09:52:13.279Z" hostname="chromium" tests="2" failures="0" skipped="0" time="0.937" errors="0">
+<testcase name="has title" classname="example.spec.js" time="0.383">
 </testcase>
-<testcase name="get started link" classname="example.spec.js" time="0.426">
-</testcase>
-</testsuite>
-<testsuite name="example.spec.js" timestamp="2026-12-18T08:58:31.247Z" hostname="firefox" tests="2" failures="0" skipped="0" time="1.729" errors="0">
-<testcase name="has title" classname="example.spec.js" time="1.096">
-</testcase>
-<testcase name="get started link" classname="example.spec.js" time="0.633">
+<testcase name="get started link" classname="example.spec.js" time="0.554">
 </testcase>
 </testsuite>
-<testsuite name="example.spec.js" timestamp="2026-12-18T08:58:31.247Z" hostname="webkit" tests="2" failures="2" skipped="0" time="0.016" errors="0">
-<testcase name="has title" classname="example.spec.js" time="0.007">
+<testsuite name="example.spec.js" timestamp="2026-12-21T09:52:13.279Z" hostname="firefox" tests="2" failures="0" skipped="0" time="2.076" errors="0">
+<testcase name="has title" classname="example.spec.js" time="1.246">
+</testcase>
+<testcase name="get started link" classname="example.spec.js" time="0.83">
+</testcase>
+</testsuite>
+<testsuite name="example.spec.js" timestamp="2026-12-21T09:52:13.279Z" hostname="webkit" tests="2" failures="2" skipped="0" time="0.019" errors="0">
+<testcase name="has title" classname="example.spec.js" time="0.01">
 <failure message="example.spec.js:4:1 has title" type="FAILURE">
 <![CDATA[  [webkit] › example.spec.js:4:1 › has title ───────────────────────────────────────────────────────
 
