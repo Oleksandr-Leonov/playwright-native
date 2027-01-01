@@ -1,17 +1,17 @@
-<testsuites id="" name="" tests="6" failures="2" skipped="0" errors="0" time="7.743907999999999">
-<testsuite name="example.spec.js" timestamp="2026-12-31T09:57:08.556Z" hostname="chromium" tests="2" failures="0" skipped="0" time="0.88" errors="0">
-<testcase name="has title" classname="example.spec.js" time="0.497">
+<testsuites id="" name="" tests="6" failures="2" skipped="0" errors="0" time="8.04076">
+<testsuite name="example.spec.js" timestamp="2027-01-01T10:26:41.208Z" hostname="chromium" tests="2" failures="0" skipped="0" time="0.684" errors="0">
+<testcase name="has title" classname="example.spec.js" time="0.26">
 </testcase>
-<testcase name="get started link" classname="example.spec.js" time="0.383">
-</testcase>
-</testsuite>
-<testsuite name="example.spec.js" timestamp="2026-12-31T09:57:08.556Z" hostname="firefox" tests="2" failures="0" skipped="0" time="2.24" errors="0">
-<testcase name="has title" classname="example.spec.js" time="1.658">
-</testcase>
-<testcase name="get started link" classname="example.spec.js" time="0.582">
+<testcase name="get started link" classname="example.spec.js" time="0.424">
 </testcase>
 </testsuite>
-<testsuite name="example.spec.js" timestamp="2026-12-31T09:57:08.556Z" hostname="webkit" tests="2" failures="2" skipped="0" time="0.012" errors="0">
+<testsuite name="example.spec.js" timestamp="2027-01-01T10:26:41.208Z" hostname="firefox" tests="2" failures="0" skipped="0" time="1.467" errors="0">
+<testcase name="has title" classname="example.spec.js" time="0.866">
+</testcase>
+<testcase name="get started link" classname="example.spec.js" time="0.601">
+</testcase>
+</testsuite>
+<testsuite name="example.spec.js" timestamp="2027-01-01T10:26:41.208Z" hostname="webkit" tests="2" failures="2" skipped="0" time="0.012" errors="0">
 <testcase name="has title" classname="example.spec.js" time="0.006">
 <failure message="example.spec.js:4:1 has title" type="FAILURE">
 <![CDATA[  [webkit] › example.spec.js:4:1 › has title ───────────────────────────────────────────────────────
